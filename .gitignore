@@ -1,0 +1,8 @@
+﻿runs/
+reports/
+aws_state/
+gcp_state/
+papers/
+*.pem
+*.docx
+finalAbstract.tex
