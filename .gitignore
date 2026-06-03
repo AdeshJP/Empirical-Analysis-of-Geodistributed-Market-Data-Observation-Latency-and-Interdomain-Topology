@@ -6,3 +6,4 @@ papers/
 *.pem
 *.docx
 finalAbstract.tex
+.env
