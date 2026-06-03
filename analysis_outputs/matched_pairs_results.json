@@ -1,0 +1,39 @@
+{
+  "window": [
+    "2026-05-23T00:00:00",
+    "2026-05-23T00:30:00"
+  ],
+  "matched_trades": 18566,
+  "first_observer_counts": {
+    "aws-ap-northeast-1": 0,
+    "aws-us-east-1": 17888,
+    "aws-us-west-2": 0,
+    "gcp-asia-northeast1": 0,
+    "gcp-us-east1": 659,
+    "gcp-us-west1": 19
+  },
+  "first_observer_pct": {
+    "aws-ap-northeast-1": 0.0,
+    "aws-us-east-1": 96.34816330927502,
+    "aws-us-west-2": 0.0,
+    "gcp-asia-northeast1": 0.0,
+    "gcp-us-east1": 3.5494990843477323,
+    "gcp-us-west1": 0.10233760637724873
+  },
+  "median_latency_ms_matched": {
+    "aws-ap-northeast-1": 94.90214399999999,
+    "aws-us-east-1": 6.351104,
+    "aws-us-west-2": 59.88736,
+    "gcp-asia-northeast1": 95.183104,
+    "gcp-us-east1": 16.423168,
+    "gcp-us-west1": 59.241088000000005
+  },
+  "median_lead_ms_vs_aws_us_east_1": {
+    "aws-ap-northeast-1": 88.86207999999999,
+    "aws-us-east-1": 0.0,
+    "aws-us-west-2": 53.905536,
+    "gcp-asia-northeast1": 89.120128,
+    "gcp-us-east1": 10.297984,
+    "gcp-us-west1": 52.871936
+  }
+}

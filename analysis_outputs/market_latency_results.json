@@ -1,0 +1,323 @@
+{
+  "aws-ap-northeast-1": {
+    "coinbase": {
+      "file": "Data/aws-ap-northeast-1/coinbase_marketdata.csv",
+      "count": 3732301,
+      "parse_failures": 0,
+      "negative_latency_count": 0,
+      "negative_latency_pct": 0.0,
+      "latency_ms": {
+        "min": 79.39481353759766,
+        "p1": 81.87315368652344,
+        "p25": 89.25286102294922,
+        "median": 91.7132797241211,
+        "mean": 103.55020904541016,
+        "p75": 95.33055877685547,
+        "p95": 156.6131134033203,
+        "p99": 296.62054443359375,
+        "p999": 1038.134033203125,
+        "max": 27935.07421875,
+        "std": 142.69619750976562
+      },
+      "arrival_unix_ns_min": 1.7794939568225106e+18,
+      "arrival_unix_ns_max": 1.780098754650077e+18,
+      "duration_hours": 167.99939654620445,
+      "peer_ip_top": {
+        "104.18.36.178": 2636643,
+        "172.64.151.78": 1095658
+      },
+      "peer_ip_unique": 2,
+      "present": true
+    },
+    "kraken": {
+      "file": "Data/aws-ap-northeast-1/kraken_marketdata.csv",
+      "count": 352023,
+      "parse_failures": 0,
+      "negative_latency_count": 0,
+      "negative_latency_pct": 0.0,
+      "latency_ms": {
+        "min": 112.86016082763672,
+        "p1": 113.2838363647461,
+        "p25": 114.63142395019531,
+        "median": 116.727294921875,
+        "mean": 121.29706573486328,
+        "p75": 121.68934631347656,
+        "p95": 142.51353454589844,
+        "p99": 171.35740661621094,
+        "p999": 275.3546142578125,
+        "max": 4195.22216796875,
+        "std": 30.222782135009766
+      },
+      "arrival_unix_ns_min": 1.779493957076893e+18,
+      "arrival_unix_ns_max": 1.7800987544013243e+18,
+      "duration_hours": 167.9992567864889,
+      "peer_ip_top": {
+        "104.17.187.205": 182260,
+        "104.17.188.205": 101503,
+        "104.17.185.205": 56287,
+        "104.17.189.205": 11973
+      },
+      "peer_ip_unique": 4,
+      "present": true
+    }
+  },
+  "aws-us-east-1": {
+    "coinbase": {
+      "file": "Data/aws-us-east-1/coinbase_marketdata.csv",
+      "count": 3735768,
+      "parse_failures": 0,
+      "negative_latency_count": 0,
+      "negative_latency_pct": 0.0,
+      "latency_ms": {
+        "min": 2.859776020050049,
+        "p1": 4.034560203552246,
+        "p25": 5.330431938171387,
+        "median": 6.48908805847168,
+        "mean": 16.478853225708008,
+        "p75": 9.830400466918945,
+        "p95": 47.63187026977539,
+        "p99": 184.79656982421875,
+        "p999": 626.7371826171875,
+        "max": 24342.41015625,
+        "std": 140.1624755859375
+      },
+      "arrival_unix_ns_min": 1.7794936001475e+18,
+      "arrival_unix_ns_max": 1.7800983991923387e+18,
+      "duration_hours": 167.99973467740443,
+      "peer_ip_top": {
+        "172.64.151.78": 2623828,
+        "104.18.36.178": 1111940
+      },
+      "peer_ip_unique": 2,
+      "present": true
+    },
+    "kraken": {
+      "file": "Data/aws-us-east-1/kraken_marketdata.csv",
+      "count": 352256,
+      "parse_failures": 0,
+      "negative_latency_count": 0,
+      "negative_latency_pct": 0.0,
+      "latency_ms": {
+        "min": 39.9549446105957,
+        "p1": 40.46361541748047,
+        "p25": 41.660160064697266,
+        "median": 44.045310974121094,
+        "mean": 49.85145950317383,
+        "p75": 48.25958251953125,
+        "p95": 73.35942077636719,
+        "p99": 125.1275634765625,
+        "p999": 349.41363525390625,
+        "max": 4110.4208984375,
+        "std": 36.80649948120117
+      },
+      "arrival_unix_ns_min": 1.7794936084965535e+18,
+      "arrival_unix_ns_max": 1.7800983999103498e+18,
+      "duration_hours": 167.9976149434311,
+      "peer_ip_top": {
+        "104.17.189.205": 241464,
+        "104.17.187.205": 65579,
+        "104.17.188.205": 25785,
+        "104.17.185.205": 18328,
+        "104.17.186.205": 1100
+      },
+      "peer_ip_unique": 5,
+      "present": true
+    }
+  },
+  "aws-us-west-2": {
+    "coinbase": {
+      "file": "Data/aws-us-west-2/coinbase_marketdata.csv",
+      "count": 3733735,
+      "parse_failures": 0,
+      "negative_latency_count": 0,
+      "negative_latency_pct": 0.0,
+      "latency_ms": {
+        "min": 38.2743034362793,
+        "p1": 41.13407897949219,
+        "p25": 43.28371047973633,
+        "median": 45.130496978759766,
+        "mean": 54.08372116088867,
+        "p75": 49.99961471557617,
+        "p95": 86.78244018554688,
+        "p99": 186.4224853515625,
+        "p999": 590.7274169921875,
+        "max": 12129.326171875,
+        "std": 92.15746307373047
+      },
+      "arrival_unix_ns_min": 1.7794937875423588e+18,
+      "arrival_unix_ns_max": 1.7800985865927055e+18,
+      "duration_hours": 167.9997362074311,
+      "peer_ip_top": {
+        "104.18.36.178": 2527909,
+        "172.64.151.78": 1205826
+      },
+      "peer_ip_unique": 2,
+      "present": true
+    },
+    "kraken": {
+      "file": "Data/aws-us-west-2/kraken_marketdata.csv",
+      "count": 352107,
+      "parse_failures": 0,
+      "negative_latency_count": 0,
+      "negative_latency_pct": 0.0,
+      "latency_ms": {
+        "min": 71.12754821777344,
+        "p1": 71.81209564208984,
+        "p25": 79.46956634521484,
+        "median": 81.21343994140625,
+        "mean": 85.47709655761719,
+        "p75": 87.5409927368164,
+        "p95": 107.70684814453125,
+        "p99": 135.5823974609375,
+        "p999": 210.64599609375,
+        "max": 4133.1650390625,
+        "std": 31.74070930480957
+      },
+      "arrival_unix_ns_min": 1.7794937917366943e+18,
+      "arrival_unix_ns_max": 1.780098580749385e+18,
+      "duration_hours": 167.99694796963556,
+      "peer_ip_top": {
+        "104.17.188.205": 173511,
+        "104.17.189.205": 85343,
+        "104.17.187.205": 63989,
+        "104.17.185.205": 15101,
+        "104.17.186.205": 14163
+      },
+      "peer_ip_unique": 5,
+      "present": true
+    }
+  },
+  "gcp-asia-northeast1": {
+    "coinbase": {
+      "file": "Data/gcp-asia-northeast1/coinbase_marketdata.csv",
+      "count": 3733798,
+      "parse_failures": 0,
+      "negative_latency_count": 0,
+      "negative_latency_pct": 0.0,
+      "latency_ms": {
+        "min": 78.33010864257812,
+        "p1": 80.50739288330078,
+        "p25": 83.94854736328125,
+        "median": 89.96723175048828,
+        "mean": 100.84730529785156,
+        "p75": 95.16928100585938,
+        "p95": 149.1727294921875,
+        "p99": 300.177978515625,
+        "p999": 1116.241455078125,
+        "max": 12373.3525390625,
+        "std": 115.89566040039062
+      },
+      "arrival_unix_ns_min": 1.7794937568857887e+18,
+      "arrival_unix_ns_max": 1.7800985556042808e+18,
+      "duration_hours": 167.9996440256,
+      "peer_ip_top": {
+        "172.64.151.78": 2071110,
+        "104.18.36.178": 1662688
+      },
+      "peer_ip_unique": 2,
+      "present": true
+    },
+    "kraken": {
+      "file": "Data/gcp-asia-northeast1/kraken_marketdata.csv",
+      "present": false
+    }
+  },
+  "gcp-us-east1": {
+    "coinbase": {
+      "file": "Data/gcp-us-east1/coinbase_marketdata.csv",
+      "count": 3737031,
+      "parse_failures": 0,
+      "negative_latency_count": 0,
+      "negative_latency_pct": 0.0,
+      "latency_ms": {
+        "min": 8.679679870605469,
+        "p1": 14.11251163482666,
+        "p25": 15.752191543579102,
+        "median": 16.758272171020508,
+        "mean": 37.40757369995117,
+        "p75": 19.915264129638672,
+        "p95": 66.49817657470703,
+        "p99": 258.7777099609375,
+        "p999": 3420.550537109375,
+        "max": 21440.294921875,
+        "std": 230.20022583007812
+      },
+      "arrival_unix_ns_min": 1.7794935100212908e+18,
+      "arrival_unix_ns_max": 1.7800983085205435e+18,
+      "duration_hours": 167.99958312575998,
+      "peer_ip_top": {
+        "172.64.151.78": 2806580,
+        "104.18.36.178": 930451
+      },
+      "peer_ip_unique": 2,
+      "present": true
+    },
+    "kraken": {
+      "file": "Data/gcp-us-east1/kraken_marketdata.csv",
+      "present": false
+    }
+  },
+  "gcp-us-west1": {
+    "coinbase": {
+      "file": "Data/gcp-us-west1/coinbase_marketdata.csv",
+      "count": 3735695,
+      "parse_failures": 0,
+      "negative_latency_count": 0,
+      "negative_latency_pct": 0.0,
+      "latency_ms": {
+        "min": 31.583232879638672,
+        "p1": 43.60371017456055,
+        "p25": 57.604862213134766,
+        "median": 59.77702331542969,
+        "mean": 68.46827697753906,
+        "p75": 65.19245147705078,
+        "p95": 102.88081359863281,
+        "p99": 205.00527954101562,
+        "p999": 438.9075927734375,
+        "max": 21499.0,
+        "std": 121.7142105102539
+      },
+      "arrival_unix_ns_min": 1.7794936397633792e+18,
+      "arrival_unix_ns_max": 1.7800984372697764e+18,
+      "duration_hours": 167.9993073325511,
+      "peer_ip_top": {
+        "104.18.36.178": 2803840,
+        "172.64.151.78": 931855
+      },
+      "peer_ip_unique": 2,
+      "present": true
+    },
+    "kraken": {
+      "file": "Data/gcp-us-west1/kraken_marketdata.csv",
+      "count": 352291,
+      "parse_failures": 0,
+      "negative_latency_count": 0,
+      "negative_latency_pct": 0.0,
+      "latency_ms": {
+        "min": 62.05158233642578,
+        "p1": 72.12797546386719,
+        "p25": 76.25689697265625,
+        "median": 89.5288314819336,
+        "mean": 89.50395965576172,
+        "p75": 93.07801818847656,
+        "p95": 112.89702606201172,
+        "p99": 146.66867065429688,
+        "p999": 242.34445190429688,
+        "max": 8454.3486328125,
+        "std": 48.76656723022461
+      },
+      "arrival_unix_ns_min": 1.7794936470627405e+18,
+      "arrival_unix_ns_max": 1.7800984386277583e+18,
+      "duration_hours": 167.99765694940444,
+      "peer_ip_top": {
+        "104.17.185.205": 192333,
+        "104.17.186.205": 142944,
+        "104.17.188.205": 6856,
+        "104.17.187.205": 6818,
+        "104.17.189.205": 3340
+      },
+      "peer_ip_unique": 5,
+      "present": true
+    }
+  }
+}
