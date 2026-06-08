@@ -1,0 +1,11 @@
+exchange,region,n_all_present_msgs,strict_win_rate,tie_inclusive_win_rate,win_1min_window_share,win_5min_window_share
+coinbase,aws-ap-northeast-1,3729023,0.0002,0.0002,0.0000,0.0000
+coinbase,aws-us-east-1,3729023,0.9297,0.9297,0.9970,0.9985
+coinbase,aws-us-west-2,3729023,0.0092,0.0092,0.0003,0.0000
+coinbase,gcp-asia-northeast1,3729023,0.0000,0.0000,0.0000,0.0000
+coinbase,gcp-us-east1,3729023,0.0594,0.0594,0.0027,0.0015
+coinbase,gcp-us-west1,3729023,0.0014,0.0014,0.0000,0.0000
+kraken,aws-ap-northeast-1,351677,0.0001,0.0001,0.0000,0.0000
+kraken,aws-us-east-1,351677,0.9795,0.9795,0.9951,0.9950
+kraken,aws-us-west-2,351677,0.0114,0.0114,0.0043,0.0050
+kraken,gcp-us-west1,351677,0.0089,0.0089,0.0006,0.0000

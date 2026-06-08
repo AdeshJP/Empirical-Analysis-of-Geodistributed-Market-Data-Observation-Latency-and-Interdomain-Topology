@@ -1,0 +1,7 @@
+exchange,level,n,predictor,target,spearman_rho,spearman_p,pearson_r,pearson_p
+coinbase,region,6,rtt_median,rel_lag_median_ms,-0.0286,0.9572,-0.3605,0.4826
+coinbase,region,6,geo_dist_to_endpoint,rel_lag_median_ms,0.4286,0.3965,0.566,0.2417
+coinbase,window_pooled,60438,rtt_window_ms,mean_lag_ms,-0.0833,0.0,-0.0854,0.0
+kraken,region,4,rtt_median,rel_lag_median_ms,-0.2,0.8,0.113,0.887
+kraken,region,4,geo_dist_to_endpoint,rel_lag_median_ms,0.2,0.8,0.4347,0.5653
+kraken,window_pooled,40272,rtt_window_ms,mean_lag_ms,0.0805,0.0,0.1331,0.0
