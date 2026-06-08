@@ -1,0 +1,17 @@
+model,n_test,mae_ms,medae_ms,n_features,exchange,task,accuracy
+geography_only (geo_cat),18132,10.034,6.453,2.0,coinbase,lag_prediction_MAE,
+rtt_only (rtt_window),18132,32.748,30.692,1.0,coinbase,lag_prediction_MAE,
+topology_aware (geo+provider+rtt+hop),18132,8.142,4.024,5.0,coinbase,lag_prediction_MAE,
+naive_mean_only,18132,31.894,35.112,1.0,coinbase,lag_prediction_MAE,
+geography_endpoint_nearest(gcp-us-west1),3022,,,,coinbase,earliest_observer_accuracy_testwindows,0.0
+geography_US_exchange(us-east-1),3022,,,,coinbase,earliest_observer_accuracy_testwindows,0.9907
+rtt_only(min_rtt),3022,,,,coinbase,earliest_observer_accuracy_testwindows,0.734
+topology_aware(ridge_argmin),3022,,,,coinbase,earliest_observer_accuracy_testwindows,0.9907
+geography_only (geo_cat),12080,5.177,1.564,2.0,kraken,lag_prediction_MAE,
+rtt_only (rtt_window),12080,20.809,27.072,1.0,kraken,lag_prediction_MAE,
+topology_aware (geo+provider+rtt+hop),12080,4.51,1.37,5.0,kraken,lag_prediction_MAE,
+naive_mean_only,12080,22.221,26.935,1.0,kraken,lag_prediction_MAE,
+geography_endpoint_nearest(gcp-us-west1),3020,,,,kraken,earliest_observer_accuracy_testwindows,0.0
+geography_US_exchange(us-east-1),3020,,,,kraken,earliest_observer_accuracy_testwindows,0.9868
+rtt_only(min_rtt),3020,,,,kraken,earliest_observer_accuracy_testwindows,0.5225
+topology_aware(ridge_argmin),3020,,,,kraken,earliest_observer_accuracy_testwindows,0.9864

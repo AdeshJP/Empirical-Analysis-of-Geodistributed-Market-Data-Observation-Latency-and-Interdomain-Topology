@@ -1,0 +1,16 @@
+# coinbase: median(arrival_row - arrival_col) ms
+region,aws-ap-northeast-1,aws-us-east-1,aws-us-west-2,gcp-asia-northeast1,gcp-us-east1,gcp-us-west1
+aws-ap-northeast-1,0.0000,85.2834,47.3891,5.8744,74.7216,33.0846
+aws-us-east-1,-85.2834,0.0000,-38.2518,-79.8665,-10.4046,-52.7154
+aws-us-west-2,-47.3891,38.2518,0.0000,-41.8205,27.6738,-14.6245
+gcp-asia-northeast1,-5.8744,79.8665,41.8205,0.0000,69.0021,27.2336
+gcp-us-east1,-74.7216,10.4046,-27.6738,-69.0021,0.0000,-42.3148
+gcp-us-west1,-33.0846,52.7154,14.6245,-27.2336,42.3148,0.0000
+
+# kraken: median(arrival_row - arrival_col) ms
+region,aws-ap-northeast-1,aws-us-east-1,aws-us-west-2,gcp-us-west1
+aws-ap-northeast-1,0.0000,72.9020,35.0408,29.1830
+aws-us-east-1,-72.9020,0.0000,-37.3978,-44.5536
+aws-us-west-2,-35.0408,37.3978,0.0000,-4.4682
+gcp-us-west1,-29.1830,44.5536,4.4682,0.0000
+
